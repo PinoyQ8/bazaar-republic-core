@@ -1,0 +1,14 @@
+﻿# Hide Makefiles, build scripts, and PowerShell from code statistics
+Makefile linguist-vendored
+*.mk linguist-vendored
+*.ps1 linguist-vendored
+scripts/** linguist-vendored
+
+# Hide test fixtures and contract snapshots
+**/test_snapshots/** linguist-generated
+**/tests/** linguist-documentation
+sdk-ports/**/tests/** linguist-documentation
+
+# Mark documentation
+docs/** linguist-documentation
+*.md linguist-documentation
