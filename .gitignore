@@ -28,3 +28,9 @@ Desktop.ini
 tsconfig.tsbuildinfo
 package-staging/
 next-env.d.ts
+
+*.pyc
+
+*.pyo
+
+*.pyd
